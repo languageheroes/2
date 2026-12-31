@@ -43,3 +43,5 @@ room:{type:'room',title:'My dream house',c:'#1D6FE0',bg:'garden',rooms:['garden'
 UNIT.games.labels.card={bg:'house',on:[['@pencil',50,50,56]]};S['x-four']={bg:'bowl',on:[['goldfish',38,52,17],['goldfish',62,48,17],['goldfish',38,73,17],['goldfish',62,71,17]]};
 const s0=9.8,L=(...a)=>({w:a.map(([t,s,k])=>[t,+(s-s0).toFixed(2),k])});
 UNIT.games.song.lines=[L(['Where’s',11.22],['the',11.54],['cat?',11.62,'cat'],['Where’s',12.42],['the',12.74],['cat?',12.82,'cat']),L(['In',13.7],['the',13.94],['kitchen,',14.02],['on',14.66],['my',14.9],['hat!',15.14]),L(['Where’s',19.7],['the',20.02],['bird?',20.18,'bird'],['Can',20.98],['you',21.22],['see?',21.38]),L(['On',22.02],['the',22.26],['balcony,',22.5],['one,',23.38],['two,',23.78],['three!',24.1]),L(['Where’s',30.58],['the',30.9],['fish?',30.98,'goldfish'],['Where’s',31.86],['the',32.1],['fish?',32.18,'goldfish']),L(['In',32.98],['the',33.14],['bathroom!',33.3],['Splish,',33.94,'goldfish'],['splish,',34.5],['splish!',35.14,'goldfish'])];}
+
+UNIT.v='04f98a';

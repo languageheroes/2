@@ -41,3 +41,5 @@ room:{type:'room',title:'My picnic',c:'#1D6FE0',bg:'cloth',rooms:['cloth','cante
 S['f-plate']={bg:'cloth',on:[['funny',50,97,80]]};
 const L=(...a)=>({w:a.map(([t,s,k])=>[t,+(s-9.4).toFixed(2),k])});
 UNIT.games.song.lines=[L(['I’m',10.82],['hungry!',11.14],['I’m',12.02],['hungry!',12.42],['What’s',13.06],['for',13.3],['lunch',13.46],['today?',13.86]),L(['Bread',14.66,'bread'],['and',14.98],['eggs',15.14,'eggs'],['and',15.38],['chicken!',15.54,'chicken'],['Hip,',16.1],['hip,',16.74],['hurray!',17.3]),L(['I’m',20.18],['thirsty!',20.5],['I’m',21.38],['thirsty!',21.7],['Water,',22.42,'water'],['please,',22.82],['for',23.22],['me!',23.38]),L(['Milk',24.1,'milk'],['for',24.5],['you',24.74],['and',25.06],['milk',25.3,'milk'],['for',25.7],['Crumb!',25.86],['One,',26.82],['two,',27.46],['three!',28.02]),L(['Yummy,',29.3],['yummy,',29.78],['yummy!',30.18],['Clap',30.74],['your',30.98],['hands',31.14],['and',31.38],['say:',31.54]),L(['Thank',32.02],['you',32.26],['for',32.42],['the',32.58],['lovely',32.74],['lunch!',33.06],['Hip,',33.54],['hip,',34.1],['hurray!',34.58])];}
+
+UNIT.v='1f5cbd';

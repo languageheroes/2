@@ -45,3 +45,5 @@ room:{type:'room',title:'My weather picture',c:'#067D5F',bg:'snow',rooms:['snowi
 S['p-winter']={bg:'snow',on:[['g-winter',50,98,88]]};
 const L=(...a)=>({w:a.map(([t,s,k])=>[t,+(s-5).toFixed(2),k])}),five=(o,k)=>[L(['I’ve',o],['got',o+.32],['one',o+.56],['mouth!',o+.84,'mouth'],['Sing',o+1.6],['with',o+2.4],['me!',o+2.68]),L(['La,',o+3.44],['la,',o+3.84],['la!',o+4.16],['One,',o+4.84],['two,',o+5.56],['three!',o+6.28])];
 UNIT.games.song.lines=[L(['I’ve',6.98],['got',7.3],['two',7.54],['eyes!',7.86,'eyes'],['Blink,',8.9],['blink,',9.38],['blink!',10.02]),L(['I’ve',10.98],['got',11.3],['one',11.54],['nose!',11.78,'nose'],['Sniff,',12.5],['sniff,',12.98],['sniff!',13.54]),L(['I’ve',14.58],['got',14.9],['two',15.14],['hands!',15.38,'hands'],['Clap,',16.1],['clap,',16.58],['clap!',17.22]),L(['I’ve',18.18],['got',18.5],['two',18.66],['legs!',18.98,'legs'],['Jump,',19.7],['jump,',20.1],['jump!',20.74]),...five(21.7),...five(31)];}
+
+UNIT.v='df68e9';
