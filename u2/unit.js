@@ -43,5 +43,6 @@ Object.assign(S,{cl:one('clock-yellow',70),ch:one('chair-brown'),wi:one('window-
 UNIT.games.dye.items.forEach(d=>d.t=d.text);
 const L=(...a)=>({w:a.map(([t,s,k])=>[t,+(s-11).toFixed(2),k])});
 UNIT.games.song.lines=[L(['Eleven,',13.54,'eleven'],['twelve!',14.34,'twelve'],['Open',15.06],['the',15.46],['door!',15.62]),L(['Thirteen,',16.42,'thirteen'],['fourteen!',17.06,'fourteen'],['Look',17.78],['for',18.1],['more!',18.26]),L(['Fifteen,',19.06,'fifteen'],['sixteen!',19.7,'sixteen'],['Red',20.42],['and',20.82],['blue!',21.06]),L(['Seventeen,',23.7,'seventeen'],['eighteen!',24.42,'eighteen'],['Pink',25.06],['ones,',25.38],['too!',25.78]),L(['Nineteen,',27.14,'nineteen'],['twenty!',28.26,'twenty'],['Black',28.98],['and',29.22],['white!',29.3]),L(['Twenty',29.78],['crayons!',30.26],['What',31.22],['a',31.38],['sight!',31.62])];}
+{const X={"count":[["six"],["eight"],["eleven"],["twelve"],["eighteen"],["nineteen"]],"colours":[["clock-orange"],["chair"],["board-blue"],["window-blue"],["table-green"]],"poster":[["canteen","garden"],["red","blue"],["Ten","Eleven"],["bear","bag"]],"forest":[["canteen","sports hall"],["desk","pupil"],["blue","red"],["Türkiye","Bangladesh"]],"gap":[0,0,0,0,0,["pencil"]]};for(const g in X)UNIT.games[g]&&X[g].forEach((a,i)=>{const q=UNIT.games[g].items[i];if(a&&q)q.opts=a[0][0]=='='?[a[0].slice(1),...a.slice(1)]:[...new Set([...q.opts,...a])]})}
 
-UNIT.v='5a35c3';
+UNIT.v='699b9a';

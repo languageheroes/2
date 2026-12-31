@@ -51,5 +51,6 @@ UNIT.games.song.lines=[
 {w:[['Thursday,',35.46,'thursday'],['Thursday!',36.1,'thursday'],['Tap,',36.82],['tap,',37.22],['tap!',37.62]]},
 {w:[['Friday,',44.02,'friday'],['Friday!',44.74,'friday'],['Jump',45.46],['and',45.94],['play!',46.18]]},
 {w:[['Saturday,',46.98,'saturday'],['Sunday!',47.7,'sunday'],['No',48.42],['school',48.66],['today!',49.06]]}];}
+{const X={"boat":[["bag","tree"],["ball","robot"],["ball","tree"],["Türkiye","Germany"]],"wherelisten":[["sports-hall"],["library"],["canteen"],["playground"]],"funny":[["robot-teacher"],["robot-teacher"],["school-tree"],["robot-teacher"]],"map":[["library","garden"],["classroom","canteen"],["Nia","Sofia"]]};for(const g in X)UNIT.games[g]&&X[g].forEach((a,i)=>{const q=UNIT.games[g].items[i];if(a&&q)q.opts=a[0][0]=='='?[a[0].slice(1),...a.slice(1)]:[...new Set([...q.opts,...a])]})}
 
 UNIT.v='5ec369';
