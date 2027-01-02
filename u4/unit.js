@@ -38,4 +38,24 @@ const L=(...a)=>({w:a.map(([t,s,k])=>[t,+(s-7.6).toFixed(2),k])});
 UNIT.games.song.lines=[L(['Who',9.06],['is',9.46],['she?',9.78],['She’s',10.58],['my',11.06],['mum!',11.3,'mum']),L(['Clap',12.26,'hands'],['your',12.82],['hands',13.14,'hands'],['and',13.7],['beat',13.94],['the',14.42],['drum!',14.66]),L(['Who',15.86],['is',16.26],['he?',16.58],['He’s',17.46],['my',17.78],['dad!',18.18,'dad']),L(['Is',19.14],['he',19.3],['happy?',19.54],['Is',20.1],['he',20.34],['sad?',20.82]),L(['Brother,',22.42,'brother'],['sister,',22.9,'sister'],['one,',23.38],['two,',23.7],['three!',24.1]),L(['This',24.66],['is',24.9],['my',25.14],['big',25.46],['family!',25.94,'family'])];}
 {const X={"elephants":[["short","blonde"],["hat","scarf"],["mother","father"],["brother","father"]],"poster":[["small","blonde"],["red","green"],["four","five"],["cat","brother"]],"gap":[["baby"],["ears"],["brother"],["They’re","I’m"],["They’re","I’m"],["grandmother"]]};for(const g in X)UNIT.games[g]&&X[g].forEach((a,i)=>{const q=UNIT.games[g].items[i];if(a&&q)q.opts=a[0][0]=='='?[a[0].slice(1),...a.slice(1)]:[...new Set([...q.opts,...a])]})}
 
-UNIT.v='d44371';
+// OUR HEROES (heroes_b2.py)
+{const S=UNIT.scenes,G=UNIT.games,it=(g,id)=>G[g].items.find(q=>q.id==id);
+Object.assign(S,{'s-blue':{bg:'garden',on:[['h-leo',50,100,88]]},'s-green':{bg:'h-greeneyes',on:[]},'x-blond':{bg:'garden',on:[['blond-hair',50,100,86]]},'s-grandfather':{bg:'hall',on:[['grandfather',50,100,86]]},'big-hand':{bg:'hall',on:[['grandfather',50,100,86]]},'x-old':{bg:'hall',on:[['grandmother',27,97,80],['grandfather',68,100,80]]},'x-nice':{bg:'family',on:[['girl',24,97,62],['mother',68,97,80]]},'x-parents':{bg:'family',on:[['mother',34,96,76],['father',72,96,84]]}});
+G.photo.at={father:['father',18,95,80],mother:['mother',46,95,74],grandmother:['grandmother',28,95,74],grandfather:['grandfather',64,100,74],sister:['sister',66,96,56],brother:['brother',85,97,46],baby:['baby',72,96,40]};
+G.match.sets[3]=['long-hair','short-hair','blond-hair','key'];
+// diff, 1: the grandmother stands at the front edge; 2: the grandfather at the lower edge
+{const q=G.diff.items[0];q.a[0][0][2]=q.b[0][0][2]=32;q.a[0][0][3]=q.b[0][0][3]=13;q.z[0]=[7,14,18,24];q.b[1]=[['grandmother',44,93,60]]}G.diff.items[1].on=[['grandfather',14,100,58]];
+G.point.on=[['father',33,79,60],['mother',53,80,54],['sister',75,78,40],['baby',42,98,28],['brother',64,98,38],['grandmother',91,99,54],['grandfather',13,100,48]];
+// who: blue eyes = Leo; the red dress, the tall father: sentences that fit our family
+Object.assign(it('who','blue-eyes'),{ok:'s-blue',opts:['s-blue','s-father','s-grandfather','s-brother']});
+Object.assign(it('who','w-dress'),{id:'d-mother',t:'The mother has got a red dress.'});Object.assign(it('who','w-tall'),{id:'my-father',t:'He’s my father! He’s tall.'});
+for(const [id,o] of [['monster-eyes','x-monster x-baby s-father s-brother'],['d-mother','s-mother s-sister s-grandmother s-father'],['w-hair','s-sister s-grandmother x-blond s-green'],['my-father','s-father s-brother s-grandfather x-baby'],['is-baby','x-baby s-brother s-father s-sister']])it('who',id).opts=o.split(' ');
+for(const g of ['gap','sentences'])it(g,'blue-eyes').pic='s-blue';
+Object.assign(it('voice','blond'),{id:'my-sister',t:'She’s my sister.',pic:'s-sister'});Object.assign(it('gap','blond'),{id:'my-brother',t:'_ my brother. He’s short.'});
+{const q=it('truth','tr-2');q.ok=1;delete q.fix;delete q.fid}
+it('talk','mother-green-eyes').pic='s-green';
+G.room.things=G.room.things.filter(t=>t[0]!='grandfather');G.room.card={bg:'stage',on:[['mother',34,94,78],['dog',74,94,42]]};
+G.labels.card={bg:'familymap'};G.dye.card={on:[['mother-0',42,54,84],['@palette',78,70,42]]}}
+// END HEROES
+
+UNIT.v='1cdcf0';

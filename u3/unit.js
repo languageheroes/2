@@ -47,4 +47,9 @@ const L=(...a)=>({w:a.map(([t,s,k])=>[t,+(s-5).toFixed(2),k])}),five=(o,k)=>[L([
 UNIT.games.song.lines=[L(['I’ve',6.98],['got',7.3],['two',7.54],['eyes!',7.86,'eyes'],['Blink,',8.9],['blink,',9.38],['blink!',10.02]),L(['I’ve',10.98],['got',11.3],['one',11.54],['nose!',11.78,'nose'],['Sniff,',12.5],['sniff,',12.98],['sniff!',13.54]),L(['I’ve',14.58],['got',14.9],['two',15.14],['hands!',15.38,'hands'],['Clap,',16.1],['clap,',16.58],['clap!',17.22]),L(['I’ve',18.18],['got',18.5],['two',18.66],['legs!',18.98,'legs'],['Jump,',19.7],['jump,',20.1],['jump!',20.74]),...five(21.7),...five(31)];}
 {const X={"monsters":[["s-m-six-arms"],["s-m-small-nose","s-m-long-nose"],["s-m-two-eyes"],["s-m-one-eye","s-m-big-mouth"]],"weather":[["w-cold"],0,["w-snowing"],0],"zog":[["arms","noses"],["hats","coats"],["coat","t-shirt"],["big","long"]],"hotel":[["library","classroom"],["shoes","gloves"],["hats","shoes"],["short","long"]],"gap":[["hat"],["eyes"],["scarf"],["glove"],["hat"],["noses"]]};for(const g in X)UNIT.games[g]&&X[g].forEach((a,i)=>{const q=UNIT.games[g].items[i];if(a&&q)q.opts=a[0][0]=='='?[a[0].slice(1),...a.slice(1)]:[...new Set([...q.opts,...a])]})}
 
-UNIT.v='df68e9';
+// OUR HEROES (heroes_b2.py)
+for(const [k,b] of [['p-cold','cold'],['p-umb','umb'],['p-hat','hat'],['p-scarf','scarf'],['p-winter','scarf'],['p-gift','gift'],['p-three','three']])UNIT.scenes[k]={bg:'h-p-'+b,on:[]};
+UNIT.scenes['p-face']={bg:'dressing',on:[['h-ela',50,100,92]]};for(const q of UNIT.games.talk.items)if(q.pic=='p-three')delete q.sign;
+// END HEROES
+
+UNIT.v='831c9a';
